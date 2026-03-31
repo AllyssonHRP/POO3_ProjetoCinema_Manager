@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineManager | Painel</title>
+
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark nav-personalizada shadow-sm">
+        <div class="container">
+            <a href="#" class="navbar-brand fw-bold d-flex align-items-center gap-2">
+                <span class="text-destaque">CineManager</span>
+            </a>
+
+            <button class="navbar-toggler custom-toggler border-0" type="button" data-bs-toggle="collapse"
+                data-bs-target="#menuPrincipal">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-center" id="menuPrincipal">
+                <ul class="navbar-nav gap-3">
+                    <li class="nav-item">
+                        <a href="./cadastro-filme.html" class="nav-link menu-link">Filmes</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="./cadastro-salas.html" class="nav-link menu-link">Salas</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="./cadastro-sessoes.html" class="nav-link menu-link">Sessões</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="./sessoes-disponiveis.html" class="nav-link menu-link">Em Cartaz</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="./venda-ingressos.html"
+                            class="nav-link btn-bilheteria px-3 rounded-pill">Bilheteria</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container mt-5">
+        <div class="row justify-content-center">
+            <div class="col-md-8 text-center">
+                <div class="card painel-boas-vindas p-5 shadow-lg border-0 rounded-4">
+                    <h1 class="fw-bolder mb-3">Painel de Controle 🎞️</h1>
+                    <p class="lead text-muted">
+                        Gerencie as operações do cinema de forma rápida e intuitiva. Selecione uma das opções no menu
+                        superior para começar.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="./js/popper.min.js"></script>
+    <script src="./js/bootstrap.min.js"></script>
+    <script src="./js/script.js"></script>
+
+</body>
+
+</html>

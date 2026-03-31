@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br" data-bs-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineManager | Cadastro de Sessões</title>
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="cadastro-sessoes">
+
+    <nav class="navbar navbar-expand-lg navbar-dark nav-personalizada shadow-sm">
+        <div class="container">
+            <a href="./index.html" class="navbar-brand fw-bold d-flex align-items-center gap-2">
+                <span class="text-destaque">CineManager</span>
+            </a>
+            <button class="navbar-toggler custom-toggler border-0" type="button" data-bs-toggle="collapse"
+                data-bs-target="#menuPrincipal">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-center" id="menuPrincipal">
+                <ul class="navbar-nav gap-3">
+                    <li class="nav-item"><a href="./index.html" class="nav-link menu-link">Home</a></li>
+                    <li class="nav-item"><a href="./cadastro-filme.html" class="nav-link menu-link">Filmes</a></li>
+                    <li class="nav-item"><a href="./cadastro-salas.html" class="nav-link menu-link">Salas</a></li>
+                    <li class="nav-item"><a href="./cadastro-sessoes.html" class="nav-link menu-link active">Sessões</a>
+                    </li>
+                    <li class="nav-item"><a href="./sessoes-disponiveis.html" class="nav-link menu-link">Em Cartaz</a>
+                    </li>
+                    <li class="nav-item"><a href="./venda-ingressos.html"
+                            class="nav-link btn-bilheteria px-3 rounded-pill">Bilheteria</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container mt-5 mb-5">
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <div class="form-wrapper">
+                    <h2 class="mb-4 text-center">Cadastro de Sessões 🕒</h2>
+
+                    <div class="d-flex flex-column gap-3">
+                        <select id="filme" class="form-select">
+                            <option value="">Carregando filmes...</option>
+                        </select>
+                        <select id="sala" class="form-select">
+                            <option value="">Carregando salas...</option>
+                        </select>
+                        <input id="data" type="datetime-local" class="form-control" title="Data e Hora da Sessão">
+                        <input id="preco" type="number" step="0.01" class="form-control"
+                            placeholder="Preço do Ingresso (R$)">
+
+                        <div class="row g-2">
+                            <div class="col-6">
+                                <select id="idioma" class="form-select">
+                                    <option value="">Idioma</option>
+                                    <option value="Dublado">Dublado</option>
+                                    <option value="Legendado">Legendado</option>
+                                </select>
+                            </div>
+                            <div class="col-6">
+                                <select id="formato" class="form-select">
+                                    <option value="">Formato</option>
+                                    <option value="2D">2D</option>
+                                    <option value="3D">3D</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <button type="button" onclick="salvarSessao()" class="btn btn-save-record mt-2 py-2 fw-bold">
+                            Salvar Sessão
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="./js/popper.min.js"></script>
+    <script src="./js/bootstrap.min.js"></script>
+    <script src="./js/script.js"></script>
+
+</body>
+
+</html>

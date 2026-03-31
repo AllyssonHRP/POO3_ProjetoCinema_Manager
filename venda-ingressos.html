@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br" data-bs-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineManager | Bilheteria</title>
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="venda-ingressos">
+
+    <nav class="navbar navbar-expand-lg navbar-dark nav-personalizada shadow-sm">
+        <div class="container">
+            <a href="./index.html" class="navbar-brand fw-bold d-flex align-items-center gap-2">
+                <span class="text-destaque">CineManager</span>
+            </a>
+            <button class="navbar-toggler custom-toggler border-0" type="button" data-bs-toggle="collapse"
+                data-bs-target="#menuPrincipal">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-center" id="menuPrincipal">
+                <ul class="navbar-nav gap-3">
+                    <li class="nav-item"><a href="./index.html" class="nav-link menu-link">Home</a></li>
+                    <li class="nav-item"><a href="./cadastro-filme.html" class="nav-link menu-link">Filmes</a></li>
+                    <li class="nav-item"><a href="./cadastro-salas.html" class="nav-link menu-link">Salas</a></li>
+                    <li class="nav-item"><a href="./cadastro-sessoes.html" class="nav-link menu-link">Sessões</a></li>
+                    <li class="nav-item"><a href="./sessoes-disponiveis.html" class="nav-link menu-link">Em Cartaz</a>
+                    </li>
+                    <li class="nav-item"><a href="./venda-ingressos.html"
+                            class="nav-link btn-bilheteria px-3 rounded-pill active">Bilheteria</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container mt-5 mb-5">
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <div class="form-wrapper">
+                    <h2 class="mb-4 text-center">Venda de Ingressos 🎫</h2>
+
+                    <div class="d-flex flex-column gap-3">
+                        <select id="sessao" class="form-select">
+                            <option value="">Selecione a Sessão</option>
+                        </select>
+                        <input id="nome" class="form-control" placeholder="Nome do Cliente">
+                        <input id="cpf" class="form-control" placeholder="CPF do Cliente">
+
+                        <div class="row g-2">
+                            <div class="col-6">
+                                <input id="assento" class="form-control" placeholder="Assento (Ex: H12)">
+                            </div>
+                            <div class="col-6">
+                                <select id="pagamento" class="form-select">
+                                    <option value="">Forma de Pagamento</option>
+                                    <option value="Pix">Pix</option>
+                                    <option value="Cartão">Cartão de Crédito/Débito</option>
+                                    <option value="Dinheiro">Dinheiro</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <button onclick="salvarIngresso()" class="btn btn-action py-2 mt-3 fw-bold fs-5">
+                            Finalizar Compra
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="./js/popper.min.js"></script>
+    <script src="./js/bootstrap.min.js"></script>
+    <script src="./js/script.js"></script>
+
+</body>
+
+</html>

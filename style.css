@@ -1,0 +1,108 @@
+/* Configurações Globais */
+body {
+    background-color: #121418; 
+    color: #e0e0e0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Customização da Navbar */
+.nav-personalizada {
+    background-color: #0b0c10;
+    border-bottom: 2px solid #e50914; 
+}
+
+.text-destaque {
+    color: #e50914; 
+    letter-spacing: 1px;
+}
+
+.menu-link {
+    color: #b3b3b3 !important;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.menu-link:hover {
+    color: #ffffff !important;
+    transform: translateY(-2px);
+}
+
+.btn-bilheteria {
+    background-color: #e50914 !important;
+    color: #ffffff !important;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.btn-bilheteria:hover {
+    background-color: #b20710 !important;
+}
+
+.painel-boas-vindas {
+    background-color: #1e2126;
+}
+
+.painel-boas-vindas h1 {
+    color: #ffffff;
+}
+
+.painel-boas-vindas .text-muted {
+    color: #a0a0a0 !important;
+}
+
+/* Wrappers para formulários (Substitui o antigo .formulario) */
+.form-wrapper {
+    background-color: #1e2126;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    margin: 0 auto;
+}
+
+.btn-action {
+    background-color: #e50914;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 20px;
+    transition: background 0.2s;
+}
+
+.btn-action:hover {
+    background-color: #c10711;
+    color: #fff;
+}
+
+.btn-save-record {
+    background-color: #e50914; 
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+}
+
+.btn-save-record:hover {
+    background-color: #e5091479;
+}
+
+.btn-add-new {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+}
+
+.btn-add-new:hover {
+    background-color: #0056b3;
+}
+
+a.link-padrao {
+    color: #e50914;
+    text-decoration: none;
+}
+
+a.link-padrao:hover {
+    color: #ff333d;
+    text-decoration: underline;
+}

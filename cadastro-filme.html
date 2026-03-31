@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-br" data-bs-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineManager | Cadastro de Filmes</title>
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="cadastro-filme">
+
+    <nav class="navbar navbar-expand-lg navbar-dark nav-personalizada shadow-sm">
+        <div class="container">
+            <a href="./index.html" class="navbar-brand fw-bold d-flex align-items-center gap-2">
+                <span class="text-destaque">CineManager</span>
+            </a>
+            <button class="navbar-toggler custom-toggler border-0" type="button" data-bs-toggle="collapse"
+                data-bs-target="#menuPrincipal">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-center" id="menuPrincipal">
+                <ul class="navbar-nav gap-3">
+                    <li class="nav-item"><a href="./index.html" class="nav-link menu-link">Home</a></li>
+                    <li class="nav-item"><a href="./cadastro-filme.html" class="nav-link menu-link active">Filmes</a>
+                    </li>
+                    <li class="nav-item"><a href="./cadastro-salas.html" class="nav-link menu-link">Salas</a></li>
+                    <li class="nav-item"><a href="./cadastro-sessoes.html" class="nav-link menu-link">Sessões</a></li>
+                    <li class="nav-item"><a href="./sessoes-disponiveis.html" class="nav-link menu-link">Em Cartaz</a>
+                    </li>
+                    <li class="nav-item"><a href="./venda-ingressos.html"
+                            class="nav-link btn-bilheteria px-3 rounded-pill">Bilheteria</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container mt-5 mb-5">
+        <div class="row justify-content-center">
+            <div class="col-md-10">
+                <div class="form-wrapper">
+                    <h2 class="mb-4 text-center">Cadastro de Filmes 🎥</h2>
+
+                    <div class="row g-3">
+                        <div class="col-md-6">
+                            <input id="titulo" class="form-control" placeholder="Título do Filme">
+                        </div>
+                        <div class="col-md-6">
+                            <select id="genero" class="form-select">
+                                <option value="" selected disabled>Selecione o Gênero</option>
+                                <option value="Ação">Ação</option>
+                                <option value="Aventura">Aventura</option>
+                                <option value="Comédia">Comédia</option>
+                                <option value="Drama">Drama</option>
+                                <option value="Ficção Científica">Ficção Científica</option>
+                                <option value="Romance">Romance</option>
+                                <option value="Terror">Terror</option>
+                                <option value="Suspense">Suspense</option>
+                                <option value="Animação">Animação</option>
+                                <option value="Fantasia">Fantasia</option>
+                            </select>
+                        </div>
+                        <div class="col-md-12">
+                            <textarea id="descricao" class="form-control" placeholder="Descrição da sinopse..."
+                                rows="3"></textarea>
+                        </div>
+                        <div class="col-md-4">
+                            <select id="classificacao" class="form-select">
+                                <option value="" selected disabled>Classificação</option>
+                                <option value="Livre">Livre</option>
+                                <option value="18+">18+</option>
+                            </select>
+                        </div>
+                        <div class="col-md-4">
+                            <input id="duracao" type="number" class="form-control" placeholder="Duração (minutos)">
+                        </div>
+                        <div class="col-md-4">
+                            <input id="estreia" type="date" class="form-control" title="Data de Estreia">
+                        </div>
+                    </div>
+
+                    <div class="text-center mt-4">
+                        <button type="button" onclick="salvarFilme()" class="btn btn-save-record px-5 py-2 fw-bold">
+                            Salvar Filme
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="./js/popper.min.js"></script>
+    <script src="./js/bootstrap.min.js"></script>
+    <script src="./js/script.js"></script>
+
+</body>
+
+</html>
